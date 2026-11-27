@@ -1,4 +1,6 @@
 import './Navigation.css'
+import { BrowserRoute as Router, Routes, Route } from 'react-router-dom'
+
 
 function  Navigation() {
     return (
