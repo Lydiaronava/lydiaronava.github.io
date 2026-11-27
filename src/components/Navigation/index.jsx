@@ -1,5 +1,5 @@
 import './Navigation.css'
-import { BrowserRoute as Router, Routes, Route } from 'react-router-dom'
+//import { BrowserRoute as Router, Routes, Route } from 'react-router-dom'
 
 
 function  Navigation() {
@@ -8,7 +8,7 @@ function  Navigation() {
             <div className="header-content">
                 <div className="page-title">
                     <h1 className="header-name">Lydia Rodriguez de la Nava</h1>
-                    <h2 className="subtitle">Reseacher in computer science applied to music</h2>
+                    {/* <h2 className="subtitle">Reseacher in computer science applied to music</h2> */}
                 </div>
                 <nav className="nav-buttons">
                         <a href="#home" className="nav-link">Home</a>
